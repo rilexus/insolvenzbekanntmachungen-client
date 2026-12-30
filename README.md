@@ -27,7 +27,7 @@ With pnpm, first allow the package and `@rilexus/browser` to run their builds in
 Then install it:
 
 ```sh
-pnpm add github:rilexus/insolvenzbekanntmachungen-client
+pnpm add github:rilexus/insolvenzbekanntmachungen-client#v0.1.0
 ```
 
 ## Usage
